@@ -1,1 +1,1 @@
-Welcome to the Muay-Thai wiki!
+[基础动作](https://github.com/lijiangdong/Muay-Thai/wiki/%E5%9F%BA%E7%A1%80%E5%8A%A8%E4%BD%9C)
